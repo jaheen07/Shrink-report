@@ -13,6 +13,7 @@
   --ink:#1D2433; --ink-2:#5B6475; --ink-3:#98A0AE;
   --bg:#F5F6F8; --card:#FFFFFF; --line:#E7E9EE; --soft:#EEF0F4;
   --r:16px;
+  --blue: #3f74b4;
 }
 *{box-sizing:border-box}
 body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:14px;font-feature-settings:"tnum"}
@@ -83,6 +84,14 @@ svg text{font-family:Inter,sans-serif}
 #toast li.done i{background:var(--coral);border-color:var(--coral);color:#fff}
 #toast .bar{height:3px;background:#2E3647;border-radius:2px;margin-top:14px;overflow:hidden}
 #toast .bar div{height:100%;width:0;background:var(--coral);transition:width .4s}
+
+/* ===== Footer ===== */
+.foot { margin-top: 28px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; text-align: center; font-size: 12px; color: var(--ink-soft); }
+.foot a { color: var(--blue); font-weight: 700; text-decoration: none; }
+.foot a:hover { text-decoration: underline; }
+.foot-brand { display: inline-flex; align-items: center; gap: 7px; }
+.foot-logo { display: block; width: 28px; height: 28px; border-radius: 4px; object-fit: cover; }
+
 @media(max-width:1000px){.kpis{grid-template-columns:repeat(2,1fr)}.grid2,.prod-grid{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
